@@ -1,0 +1,4 @@
+Student Performance Analysis
+Total Students: 15
+Average Marks: 67.53
+Attendance Correlation: 0.98

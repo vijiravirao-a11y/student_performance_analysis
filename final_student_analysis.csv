@@ -1,0 +1,16 @@
+Student_ID,Attendance,Maths,Computer_Science,English,Average_Marks,Low_Attendance,Failed_Subjects,Result
+S01,95,85,90,80,85.0,False,0,Pass
+S02,88,78,82,75,78.33333333333333,False,0,Pass
+S03,70,45,50,55,50.0,True,0,Pass
+S04,65,38,35,40,37.666666666666664,True,2,Needs Improvement
+S05,92,92,95,88,91.66666666666667,False,0,Pass
+S06,78,65,70,68,67.66666666666667,False,0,Pass
+S07,85,88,91,85,88.0,False,0,Pass
+S08,60,30,28,32,30.0,True,3,Needs Improvement
+S09,98,95,98,90,94.33333333333333,False,0,Pass
+S10,75,55,60,58,57.666666666666664,False,0,Pass
+S11,82,72,75,70,72.33333333333333,False,0,Pass
+S12,55,25,30,35,30.0,True,3,Needs Improvement
+S13,90,89,92,87,89.33333333333333,False,0,Pass
+S14,68,42,48,45,45.0,True,0,Pass
+S15,96,98,96,94,96.0,False,0,Pass
