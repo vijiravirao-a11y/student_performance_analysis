@@ -65,3 +65,13 @@ This project uses fictional sample data for learning purposes. The pass and impr
 This project helped me understand the basics of data analysis and how Python can be used to explore and visualise data.
 
 It is a small step in my learning journey, and I look forward to building more projects and improving my skills./
+
+## **👩‍💻 About Me**
+
+**Vijayalakshmi Bai R**
+Passionate and interested in:
+- AI & ML
+- Python
+- Data Science
+- Cybersecurity
+- Ambitious Learner
